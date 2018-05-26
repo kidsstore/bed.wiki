@@ -24,6 +24,7 @@ Also, toddler bed could be described as a fold up bed, and there are several typ
 
 You must consider the activity level and personality of the kid before you decide on which kind of toddler bed to buy. You don’t want a hassle trip with your kid, right? So, a toddler travel bed is the best solution!
 
+[Best toddler bed with rails](https://gitlab.com/kidstore/bed/wikis/Best-Toddler-Bed-with-Rails)
 
 ## Types of Toddler Travel Beds
 
